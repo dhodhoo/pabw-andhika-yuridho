@@ -132,7 +132,7 @@ dark:text-white"
         <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
           {isEdit
             ? "Perbarui judul, konten, dan lampiran artikel Anda."
-            : "Publikasikan artikel atau tutorial baru ke Blog Laravel."}
+            : "Publikasikan artikel atau tutorial baru ke Blog NestJS."}
         </p>
       </div>
 

@@ -55,7 +55,7 @@ white"
           Buat Akun Baru
         </h1>
         <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-          Daftar untuk mulai mempublikasikan artikel di Blog Laravel.
+          Daftar untuk mulai mempublikasikan artikel di Blog NestJS.
         </p>
       </div>
 

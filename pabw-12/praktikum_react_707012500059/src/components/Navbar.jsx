@@ -36,7 +36,7 @@ gray-900 whitespace-nowrap dark:text-white"
             >
               Blog
               <span className="text-primary-600 dark:text-primary-500">
-                Laravel
+                NestJS
               </span>
             </span>
           </Link>
